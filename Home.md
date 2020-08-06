@@ -6,7 +6,7 @@ This software allows to train and use neural networks for microscopy written in 
 * [[Usage]]
 * [[Adding networks]]
 
-# Requirements
+## Requirements
 
 You need a computer with a graphics card for doing calculations on gpus. You need FIJI/ImageJ and anaconda. 
 
