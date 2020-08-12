@@ -6,3 +6,4 @@
 1. In your scripts use ```parser = ParserCreator.createArgumentParser("./evaluate.yml")``` to create a parser from the corresponding yml-file and use the parser to parse the command line options ```args = parser.parse_args(argv[1:])```
 1. Pass the option values on to your network and run the training, prediction or evaluation.
 1. When finished the script must output a marker, so that ImageJ will know that it finished. Use ```print("---training done---")```, ```print("---evaluation done---")``` or ```print("---prediction done---")``` in the corresponding scripts.
+1. Put a html file named ```info.html``` about your network into the folder of the network. It can use an image named ```picture.png``` from the same folder. This file will be displayed when the user presses the info-button in ImageJ.
