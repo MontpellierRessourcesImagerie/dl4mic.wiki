@@ -39,4 +39,20 @@ Set the path to the python executable if it has not been found automatically.
 * **install deep-learning env.**
 Install the conda-env in which the python code will be executed. You need to do this one time before using a network, see [Installation](https://github.com/MontpellierRessourcesImagerie/dl4mic/wiki/Installation).
 
+![train](http://dev.mri.cnrs.fr/attachments/download/2256/book-open.png)
+
+Run the training of the network, using the images and parameters configured in the ```user parameters```. When the training is finished, a plot of the loss and of the validation loss will be displayed.
+
+![evaluate](http://dev.mri.cnrs.fr/attachments/download/2261/check-circle.png)
+
+Evaluate the network. Different metrics, depending on the given network, will be calculated and displayed.
+
+![predict](http://dev.mri.cnrs.fr/attachments/download/2262/play.png)
+
+Apply the trained network to your images. If a single image or a stack is open, it will be used as input data and the result will likewise be opened as an image or a stack. Otherwise the tool will ask for a folder containing the input images and a folder into which the result images will be saved. Depending on the network, more than one result image might be created per input image, for example a probability map and a binary mask.
+
+
+
+
+
 
