@@ -15,3 +15,4 @@ You need a computer with a graphics card for doing calculations on gpus. You nee
 The first networks that will be integrated are those from the project [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki)
 
 * [[Noise2Void]]   
+* [[UNet]]
