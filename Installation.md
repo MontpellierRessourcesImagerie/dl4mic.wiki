@@ -1,7 +1,7 @@
 # Prerequisites
 
 You must have [Fiji](https://imagej.net/Fiji/Downloads) and [anaconda](https://www.anaconda.com/products/individual) or [miniconda](https://docs.conda.io/en/latest/miniconda.html) installed. If you do not already have a conda installed, I recommend miniconda. 
-On windows make sure that the system variables for anaconda are set as described [here](https://medium.com/@GalarnykMichael/install-python-on-windows-anaconda-c63c7c3d1444). It must be possible to run conda from a cmd-window. For miniconda, select the option to set the system variables during the installation.
+On windows make sure that the system variables for anaconda are set as described [here](https://medium.com/@GalarnykMichael/install-python-on-windows-anaconda-c63c7c3d1444). For miniconda, select the option to set the system variables during the installation.
 
 # Installation
 
